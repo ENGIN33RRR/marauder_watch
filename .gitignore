@@ -1,0 +1,17 @@
+# DipTrace temp/backup files
+~*
+*.bak
+
+# Archives (published separately, see releases)
+*.rar
+*.7z
+*.zip
+
+# Build outputs
+Software/src/build/
+Software/src/build.build/
+*.elf.map
+
+# OS junk
+.DS_Store
+Thumbs.db
